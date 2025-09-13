@@ -1,0 +1,136 @@
+/* Make body full screen */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f8;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+/* Main Container Full Screen */
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  max-width: 100%;
+  background-color: #f7f7f8;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+/* Header */
+h2 {
+  text-align: center;
+  padding: 20px 0;
+  background: #1a73e8;
+  color: #fff;
+  margin: 0;
+  font-weight: 600;
+  font-size: 28px; /* much bigger header font */
+}
+
+/* Chat Box - fill remaining height */
+.chat-box {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* bigger gap between messages */
+  background-color: #f8f9fb;
+}
+
+/* Chat bubbles */
+.message-bubble {
+  display: inline-block;
+  padding: 18px 22px; /* bigger padding */
+  border-radius: 20px;
+  max-width: 70%;
+  word-wrap: break-word;
+  font-size: 20px; /* much bigger message font */
+  line-height: 1.8;
+}
+
+/* User & Bot Styles */
+.user-msg .message-bubble {
+  background-color: #1a73e8;
+  color: #fff;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.bot-msg .message-bubble {
+  background-color: #e5e5ea;
+  color: #111;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.sender {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px; /* bigger sender font */
+  opacity: 0.85;
+}
+
+/* Input Section fixed at bottom */
+.input-section {
+  display: flex;
+  padding: 18px 24px; /* bigger padding */
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+  gap: 14px;
+}
+
+/* Input Field */
+input {
+  flex: 1;
+  padding: 18px 22px; /* bigger input */
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 18px; /* much bigger input font */
+}
+
+input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 6px rgba(26, 115, 232, 0.6);
+}
+
+/* Send Button */
+button {
+  padding: 18px 26px; /* bigger button */
+  border: none;
+  border-radius: 30px;
+  background-color: #1a73e8;
+  color: #fff;
+  font-size: 18px; /* bigger button text */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #155ab6;
+}
+
+/* Loading indicator */
+.loading .message-bubble {
+  font-style: italic;
+  color: #999;
+  background-color: #e5e5ea;
+}
+
+/* Scrollbar styling */
+.chat-box::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.3);
+  border-radius: 5px;
+}

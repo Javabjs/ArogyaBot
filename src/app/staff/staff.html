@@ -1,0 +1,14 @@
+<div class="staff-wrapper">
+  <h2>Select a Staff</h2>
+  <div class="staff-buttons">
+    <button (click)="selectStaff(1)">Staff 1</button>
+    <button (click)="selectStaff(2)">Staff 2</button>
+    <button (click)="selectStaff(3)">Staff 3</button>
+  </div>
+
+  <div class="staff-display">
+    <app-staff1 *ngIf="selectedStaff === 1"></app-staff1>
+    <app-staff2 *ngIf="selectedStaff === 2"></app-staff2>
+    <app-staff3 *ngIf="selectedStaff === 3"></app-staff3>
+  </div>
+</div>

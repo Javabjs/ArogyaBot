@@ -1,0 +1,22 @@
+.staff2-container {
+  background: #f3e5f5;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(156, 39, 176, 0.2);
+  color: #4a148c;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+li {
+  margin: 6px 0;
+}

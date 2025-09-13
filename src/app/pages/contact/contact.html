@@ -1,0 +1,75 @@
+<div class="contact-container">
+  <h2>Contact Us</h2>
+
+  <form (ngSubmit)="onSubmit()" *ngIf="!submitted" class="contact-form" novalidate>
+
+    <div class="input-group">
+      <input
+        id="name"
+        type="text"
+        [(ngModel)]="name"
+        name="name"
+        placeholder="Your Name"
+        [ngClass]="{'valid-input': isNameValid(), 'invalid-input': name && !isNameValid()}"
+        required
+        autocomplete="off"
+      />
+      <label for="name">Your Name</label>
+
+      <div *ngIf="name && !isNameValid()" class="error-message">
+        Name did not match
+      </div>
+    </div>
+
+    <div class="input-group">
+      <input
+        id="email"
+        type="email"
+        [(ngModel)]="email"
+        name="email"
+        placeholder="Your Email"
+        required
+        autocomplete="off"
+      />
+      <label for="email">Your Email</label>
+    </div>
+
+    <div class="input-group">
+      <input
+        id="mobile"
+        type="text"
+        [(ngModel)]="mobile"
+        name="mobile"
+        placeholder="Mobile Number"
+        maxlength="10"
+        [ngClass]="{'valid-input': isMobileValid(), 'invalid-input': mobile && !isMobileValid()}"
+        required
+        autocomplete="off"
+      />
+      <label for="mobile">Mobile Number</label>
+
+      <div *ngIf="mobile && !isMobileValid()" class="error-message">
+        Mobile number must be exactly 10 digits
+      </div>
+    </div>
+
+    <div class="input-group">
+      <textarea
+        id="message"
+        [(ngModel)]="message"
+        name="message"
+        placeholder="Your Message"
+        required
+      ></textarea>
+      <label for="message">Your Message</label>
+    </div>
+
+    <button type="submit" [disabled]="!formValid()">Send Message</button>
+  </form>
+
+  <div *ngIf="submitted" class="success-message">
+    <p>Thank you, <strong>{{ name }}</strong>!</p>
+    <p>We have received your message and will contact you at <strong>{{ email }}</strong>.</p>
+    <p>Your mobile number: <strong>{{ mobile }}</strong></p>
+  </div>
+</div>

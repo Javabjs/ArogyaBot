@@ -1,0 +1,105 @@
+/* Hero Section */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  overflow: hidden;
+
+  /* Background image */
+  background: url('/assets/background.webp') no-repeat center center/cover;
+}
+
+/* Dark overlay for readability */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 32, 39, 0.6); 
+  z-index: 0;
+}
+
+/* Hero text stays above overlay */
+.hero h1,
+.hero p,
+.btn-feature-card {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Fancy Feature-Card Button */
+.btn-feature-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  color: #2c5364;
+  font-weight: bold;
+  padding: 0.9rem 1.8rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  margin-top: 30px;
+}
+
+.btn-feature-card i {
+  transition: transform 0.3s ease;
+}
+
+.btn-feature-card:hover {
+  background: #00f2fe;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.btn-feature-card:hover i {
+  transform: translateX(6px);
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  background: #f9f9f9;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  flex: 1 1 250px;
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.feature-card h3 {
+  margin-bottom: 0.8rem;
+  color: #2c5364;
+}

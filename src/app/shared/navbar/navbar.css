@@ -1,0 +1,115 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 1.5rem; /* very slim padding */
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1); /* lighter shadow */
+  border-radius: 0 0 6px 6px;
+  font-size: 0.9rem; /* smaller text */
+}
+
+/* Navbar Links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 0.8rem; /* compact spacing */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar ul li a:hover {
+  color: #00f2fe;
+}
+
+/* Profile / Login Section */
+.profile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* minimal spacing */
+  font-weight: 500;
+}
+
+.profile span {
+  cursor: pointer;
+}
+
+/* Dropdown Menu */
+.profile .dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  color: #203a43;
+  min-width: 130px; /* compact width */
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  overflow: hidden;
+  flex-direction: column;
+  z-index: 10;
+}
+
+.profile:hover .dropdown {
+  display: flex;
+}
+
+.profile .dropdown a {
+  padding: 0.45rem 0.75rem; /* smaller padding */
+  text-decoration: none;
+  color: #203a43;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.profile .dropdown a:hover {
+  background: #f0f0f0;
+}
+
+/* Login Link */
+.profile a {
+  text-decoration: none;
+  color: #00f2fe;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.profile a:hover {
+  color: white;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.25rem 0.8rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.4rem;
+  }
+
+  .profile {
+    margin-top: 0.2rem;
+  }
+
+  .profile .dropdown {
+    right: 0.3rem;
+  }
+}

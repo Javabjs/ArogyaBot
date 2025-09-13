@@ -1,0 +1,28 @@
+<header class="navbar">
+  <div class="brand">AarogyaBot<span class="dot">.</span></div>
+  <nav class="nav-links">
+    <a routerLink="" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="about" routerLinkActive="active">About</a>
+    <!--a routerLink="services" routerLinkActive="active">Services</a>
+    <a routerLink="gallery" routerLinkActive="active">Gallery</a>
+    <a routerLink="team" routerLinkActive="active">Team</a>
+    <a routerLink="careers" routerLinkActive="active">Careers</a>
+    <a routerLink="blog" routerLinkActive="active">Blog</a>-->
+    <a routerLink="contact" routerLinkActive="active">Contact</a>
+    <a routerLink="login" routerLinkActive="active">Login</a>
+    <!--a routerLink="faq" routerLinkActive="active">FAQ</a>
+    <a routerLink="/staff" routerLinkActive="active">Staff</a>-->
+    <a routerLink="/chatbot" routerLinkActive="active">chatbot</a>
+    <!-- <button [routerLink]="['/chatbot']" class="btn btn-chatbot">
+  🤖 AI Chatbot
+</button> -->
+  </nav>
+</header>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="footer">
+  <p>&copy; 2025 AarogyaBot Inc. All rights reserved.</p>
+</footer>

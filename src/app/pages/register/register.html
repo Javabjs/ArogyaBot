@@ -1,0 +1,63 @@
+<div class="register-wrapper">
+  <div class="register-container">
+    <h2>Create Account</h2>
+    <form (ngSubmit)="onRegister()" #registerForm="ngForm">
+      
+      <div class="input-group">
+        <label for="username">username</label>
+        <input
+          id="username"
+          type="text"
+          [(ngModel)]="username"
+          name="username"
+          placeholder="Choose a username"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="email">email</label>
+        <input
+          id="email"
+          type="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="phone">PhoneNumber</label>
+        <input
+          id="phone"
+          type="tel"
+          [(ngModel)]="phone"
+          name="phone"
+          placeholder="Enter your phone number"
+          required
+        />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input
+          id="password"
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="Choose a password"
+          required
+        />
+      </div>
+
+      <button type="submit" [disabled]="!registerForm.form.valid">Register</button>
+    </form>
+
+    <!-- ✅ Link to go back to Login -->
+    <p class="back-link">
+      Already have an account?  
+      <a [routerLink]="['/login']">Back to Login</a>
+    </p>
+  </div>
+</div>
