@@ -9,7 +9,7 @@ import { FormsModule } from '@angular/forms';
   templateUrl: './contact.html',
   styleUrls: ['./contact.css']
 })
-export class ContactComponent {
+export class Contact {
   name = '';
   email = '';
   mobile = '';

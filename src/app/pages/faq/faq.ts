@@ -8,7 +8,7 @@ import { CommonModule } from '@angular/common';
   templateUrl: './faq.html',
   styleUrls: ['./faq.css']
 })
-export class FaqComponent {
+export class Faq {
   faqs = [
     {
       question: "What services do you offer?",

@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { bootstrapApplication } from '@angular/platform-browser';
 import { RouterModule, provideRouter } from '@angular/router';
+import { provideHttpClient } from '@angular/common/http'; 
 import { routes } from './app.routes';
 import { NavbarComponent } from './shared/navbar/navbar';
 
@@ -18,6 +19,7 @@ export class App {}
 
 bootstrapApplication(App, {
   providers: [
-    provideRouter(routes)
+    provideRouter(routes),
+    provideHttpClient() 
   ]
 });
